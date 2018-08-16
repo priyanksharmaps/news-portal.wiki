@@ -1,0 +1,1 @@
+Following are the scripts which need to run on mongo to run the project
